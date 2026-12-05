@@ -1,0 +1,14 @@
+{
+  "application": "Grade Goal",
+  "formatVersion": 1,
+  "savedAt": "2026-12-01 21:30:00",
+  "desiredSgpa": 8.75,
+  "subjects": [
+    {"name": "Engineering Mathematics III", "credits": 4, "cie1": 24, "cie2": 27, "internalMarks": 18, "expectedSee": 42, "seeCompleted": true},
+    {"name": "Data Structures", "credits": 4, "cie1": 26, "cie2": 28, "internalMarks": 17, "expectedSee": 45.5, "seeCompleted": false},
+    {"name": "Digital Design", "credits": 3, "cie1": 20, "cie2": 22, "internalMarks": 15, "expectedSee": 34, "seeCompleted": false},
+    {"name": "Object Oriented Programming", "credits": 3, "cie1": 25, "cie2": 25, "internalMarks": 17, "expectedSee": 44, "seeCompleted": false},
+    {"name": "Operating Systems", "credits": 3, "cie1": 18, "cie2": 21, "internalMarks": 14, "expectedSee": 16, "seeCompleted": false},
+    {"name": "Environmental Studies", "credits": 1, "cie1": 22, "cie2": 24, "internalMarks": 16, "expectedSee": 40, "seeCompleted": true}
+  ]
+}
